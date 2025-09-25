@@ -74,3 +74,4 @@ Ayrıca, bu proje sayesinde derin öğrenmenin bilgisayarlı görü (computer vi
 # Linkler
 
 https://www.kaggle.com/code/eneserenseven/notebookb513f712a0/notebook
+https://www.kaggle.com/code/iremacinan/notebook0b53253caa
